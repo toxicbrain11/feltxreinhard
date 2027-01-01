@@ -1,0 +1,3 @@
+git clone https://github.com/FxEmbed/FxEmbed.git
+cd FxEmbed
+npm install
